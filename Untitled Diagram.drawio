@@ -1,0 +1,22 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0" version="29.6.0">
+  <diagram name="Page-1" id="GsMXYlfkDaYFLZ7_k2vx">
+    <mxGraphModel dx="1506" dy="818" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ZP6XBUvZ_ub8_Dh9hFzp-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="McpHost" vertex="1">
+          <mxGeometry height="90" width="410" x="30" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="ZP6XBUvZ_ub8_Dh9hFzp-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="McpClient" vertex="1">
+          <mxGeometry height="60" width="120" x="50" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="ZP6XBUvZ_ub8_Dh9hFzp-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="McpServer" vertex="1">
+          <mxGeometry height="90" width="700" x="30" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="ZP6XBUvZ_ub8_Dh9hFzp-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="McpServer" vertex="1">
+          <mxGeometry height="90" width="350" x="460" y="170" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
